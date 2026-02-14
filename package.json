@@ -1,0 +1,25 @@
+{
+  "name": "todo-fullstack-app",
+  "version": "1.0.0",
+  "description": "A full-stack todo application with authentication and task management",
+  "scripts": {
+    "dev": "concurrently \"cd backend && python -m src.api.main\" \"cd frontend && npm run dev\"",
+    "dev:backend": "cd backend && python -m src.api.main",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && pip install -r requirements.txt",
+    "setup": "npm run install:all"
+  },
+  "keywords": [
+    "todo",
+    "fullstack",
+    "nextjs",
+    "fastapi",
+    "postgresql",
+    "authentication"
+  ],
+  "author": "Todo App Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
